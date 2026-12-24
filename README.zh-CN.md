@@ -17,7 +17,7 @@
 
 - **[CalRelay](https://github.com/freesialuo/CalRelay)**（Rust）：自托管的日历中枢，从持久化队列发送提醒。有 400 多个 Rust 测试、Kani 证明，以及在投递过程中强杀服务进程的系统测试。
 - **[contrib-scout](https://github.com/freesialuo/contrib-scout)**（Rust）：AI 编程代理在寻找开源 Issue 时共用的“笔记本”。已发布到 npm，有 7 项必过检查，其中包括在 5 个平台上的原生测试。
-- **[dwave](https://github.com/freesialuo/dwave)**（Rust）：只读工具，用来查找和跟踪 Drips Wave 各计划里的 Issue。有 380 多个离线运行的测试，同步不超出请求预算。
+- **[dwave](https://github.com/freesialuo/dwave)**（Rust）：只读工具，用来查找和跟踪 Drips Wave 各计划里的 Issue。有 450 多个离线运行的测试，同步不超出请求预算。
 - **[Kairos](https://github.com/freesialuo/kairos)**（Rust、WebAssembly）：运行在 Cloudflare Workers 上的日历应用，通行密钥校验为自行实现。
 - **[Mayday Landing Assist](https://github.com/freesialuo/mayday-landing-assist)**（C#、Python）：Mayday Airways 的着陆辅助模组。一条可解释的制导律加一个有界的学习修正量，在 JAX 写的飞行物理孪生里训练。
 - **[DCPortal](https://github.com/freesialuo/dcPortal)**（Go）：面向私有 Discord Bot 的授权安装门户。
@@ -25,9 +25,9 @@
 #### 已合并到上游
 
 - **[mcp-grafana](https://github.com/grafana/mcp-grafana)**（Grafana，Go）：[#1890](https://github.com/grafana/mcp-grafana/pull/1890)
-- **[MaaEnd](https://github.com/MaaEnd/MaaEnd)**（游戏自动化）：[#7558](https://github.com/MaaEnd/MaaEnd/pull/7558)、[#7881](https://github.com/MaaEnd/MaaEnd/pull/7881)、[#7939](https://github.com/MaaEnd/MaaEnd/pull/7939)
+- **[MaaEnd](https://github.com/MaaEnd/MaaEnd)**（游戏自动化）：[#7558](https://github.com/MaaEnd/MaaEnd/pull/7558)、[#7881](https://github.com/MaaEnd/MaaEnd/pull/7881)、[#7939](https://github.com/MaaEnd/MaaEnd/pull/7939)、[#8056](https://github.com/MaaEnd/MaaEnd/pull/8056)
 - **[rocketmq-rust](https://github.com/mxsm/rocketmq-rust)**（Rust）：[#12981](https://github.com/mxsm/rocketmq-rust/pull/12981)
-- **Stellar Wave 的项目：** Bimex [#489](https://github.com/David1984TK/Bimex/pull/489)、[#490](https://github.com/David1984TK/Bimex/pull/490)、[#491](https://github.com/David1984TK/Bimex/pull/491)、[#495](https://github.com/David1984TK/Bimex/pull/495) · Quoin [#345](https://github.com/SkyyNineCrew/Quoin/pull/345) · soroban-upgrade-manager [#312](https://github.com/ogenyialice120/soroban-upgrade-manager/pull/312)
+- **Stellar Wave 的项目：** Bimex [#489](https://github.com/David1984TK/Bimex/pull/489)、[#490](https://github.com/David1984TK/Bimex/pull/490)、[#491](https://github.com/David1984TK/Bimex/pull/491)、[#495](https://github.com/David1984TK/Bimex/pull/495) · cougr [#583](https://github.com/salazarsebas/cougr/pull/583)、[#584](https://github.com/salazarsebas/cougr/pull/584)、[#588](https://github.com/salazarsebas/cougr/pull/588)、[#599](https://github.com/salazarsebas/cougr/pull/599) · Hamplard [#1064](https://github.com/Hamplard-Hub/Hamplard--contracts/pull/1064)、[#1086](https://github.com/Hamplard-Hub/Hamplard--contracts/pull/1086) · kindfi [#1181](https://github.com/kindfi-org/kindfi/pull/1181)、[#1182](https://github.com/kindfi-org/kindfi/pull/1182) · mimir-markets [#1298](https://github.com/mimir-stellar/mimir-markets/pull/1298)、[#1312](https://github.com/mimir-stellar/mimir-markets/pull/1312) · soroban-quest [#464](https://github.com/JafetCHVDev/soroban-quest/pull/464)、[#465](https://github.com/JafetCHVDev/soroban-quest/pull/465) · Wraith docs [#261](https://github.com/wraith-protocol/docs/pull/261)、[#262](https://github.com/wraith-protocol/docs/pull/262) · akkuea [#1520](https://github.com/akkuea/akkuea/pull/1520) · mercato-dapp [#348](https://github.com/mercato-supply-chain/mercato-dapp/pull/348) · Mimir telegram-bot [#1458](https://github.com/mimir-stellar/telegram-bot/pull/1458) · Quoin [#345](https://github.com/SkyyNineCrew/Quoin/pull/345) · soroban-security-portal [#316](https://github.com/Inferara/soroban-security-portal/pull/316) · soroban-upgrade-manager [#312](https://github.com/ogenyialice120/soroban-upgrade-manager/pull/312) · stellar-app-os [#2163](https://github.com/Farm-credit/stellar-app-os/pull/2163) · TaskChain [#294](https://github.com/Lumina-eX/TaskChain/pull/294) · Wraith SDK [#310](https://github.com/wraith-protocol/sdk/pull/310)
 
 <details>
 <summary><b>我怎么做事（附证据）</b></summary>
